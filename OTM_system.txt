@@ -1,0 +1,30 @@
+@startuml
+
+package el-Campus{
+    usecase "アンケートに回答" as u1
+    usecase "課題をダウンロードする" as u2
+    usecase "掲示板をみる" as u3
+    usecase "試験を受ける" as u4
+    usecase "コンテンツを視聴する" as u5
+    usecase "お知らせを発行する" as u6
+}
+package "UNIVARSAL PASSPORT"{
+    usecase "シラバス参照" as u7
+    usecase "履修登録" as u8
+    usecase "成績確認" as u9
+    usecase "時間割" as u10
+    usecase "資格希望" as u11
+}
+:学生: --> u1
+:学生: --> u2
+:学生: --> u3
+:学生: --> u4
+:学生: --> u5
+:教師: --> u6
+:学生: --> u7
+:学生: --> u8
+:学生: --> u9
+:学生: --> u10
+:学生: --> u11
+
+@enduml
